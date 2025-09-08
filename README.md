@@ -1,1 +1,1 @@
-# MLOps2025Exercises
+# MLOps2025
